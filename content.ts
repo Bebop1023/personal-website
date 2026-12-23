@@ -11,12 +11,12 @@ export const site = {
   title: "Miles Johnson | Software Engineer, AI Builder & Founder | NC A&T",
   // Shown under your name in Google results (keep it under ~160 characters)
   description:
-    "Miles Johnson is a Computer Science student at North Carolina A&T, co-founder of AutonomIQ, a hackathon-winning AI builder, and a former cybersecurity intern.",
+    "Miles Johnson is a Computer Science student at North Carolina A&T, an incoming Apple capstone intern, co-founder of AutonomIQ, and a hackathon-winning AI builder.",
   // Words people might search to find you
   keywords: [
     "Miles Johnson", "Miles Chance Johnson", "Miles Johnson NC A&T", "North Carolina A&T computer science",
     "software engineer", "AI developer", "cybersecurity", "AutonomIQ", "Operating System clothing", "OS//TEMPO",
-    "PitchPad", "ScholarSync", "HBCU", "Greensboro NC", "USA Taekwondo",
+    "PitchPad", "ScholarSync", "Kairos", "Apple intern", "HBCU", "Greensboro NC", "USA Taekwondo",
   ],
   // Google Search Console verification code (leave "" until you have one)
   googleVerification: "",
@@ -28,11 +28,11 @@ export const site = {
   // Picture of page 1 of the resume, shown in the Resume section near the top.
   // When you swap the PDF, ask Claude to regenerate this image too.
   resumePreview: "/resume-preview.jpg",
-  resumeUpdated: "Oct 2026",
+  resumeUpdated: "Dec 2026",
 };
 
 export const hero = {
-  status: "Prev. Cyber & Security Operations Intern @ Ridge IT Cyber",
+  status: "Incoming Capstone Intern @ Apple",
   headline: ["I build software,", "secure systems,", "and businesses."],
   intro:
     "CS student at North Carolina A&T and co-founder of AutonomIQ, a voice AI startup. I ship AI products at hackathons, have triaged real threats in CrowdStrike, and run a streetwear brand on the side.",
@@ -59,7 +59,7 @@ export const contact = {
   headline: "Let’s work",
   accent: "together.",
   blurb:
-    "I’m looking for software engineering, security, and fintech internships for Summer 2027. Recruiters, founders, and fellow builders: my inbox is open.",
+    "I’m interning at Apple in Summer 2027, and I’m always glad to hear from recruiters, founders, and fellow builders. My inbox is open.",
   signoff: "Thanks for stopping by.",
 };
 
@@ -81,6 +81,16 @@ export const skills = [
 ];
 
 export const experience = [
+  {
+    role: "Incoming Capstone Intern",
+    org: "Apple",
+    link: "https://www.apple.com",
+    dates: "Summer 2027",
+    points: [
+      "Joining Apple as a capstone intern in Summer 2027.",
+    ],
+    tags: ["Apple"],
+  },
   {
     role: "Cyber & Security Operations Intern",
     org: "Ridge IT Cyber",
@@ -104,7 +114,7 @@ export const projects = [
     summary:
       "An AI security platform that covers all 3 of the challenge's mission areas in one system: bots and password-guessing attacks on logins, phishing and impersonation aimed at people (including manipulative messages written by an AI), and prompt injection and data leaks targeting a company's own AI agents. It links separate warning signs into one incident, stops dangerous AI actions automatically, and leaves the big decisions to a human.",
     points: [
-      "My role on a 4-person team: built all 3 detectors (Login Guard, Comms Guard, and the prompt-injection scanner) plus the red team that attacks the system to prove the defenses hold. Login Guard never flags someone as a bot just for using a password manager or screen reader.",
+      "My role on a 4-person team: AI lead and pitch lead. I built all 3 detectors (Login Guard, Comms Guard, and the prompt-injection scanner) plus the red team that attacks the system to prove the defenses hold. Login Guard never flags someone as a bot just for using a password manager or screen reader.",
       "Code, not AI, scores every event from 0 to 100 and links related signals into one incident: three Medium warnings (45, 50, 55) become one Critical incident at 85. Responses scale with the risk (watch, slow, challenge, block), and a held message can be released if it was a false alarm.",
       "During our live presentation, the whole audience attacked it from their phones: password guessing, fake boss wire requests, and tricking the finance AI. Each incident maps to MITRE ATT&CK and ATLAS, an AI analyst explains what happened but can't take action, and every decision goes into a tamper-evident audit log.",
       "An Agent Firewall checks every AI action before it runs through 5 layers (injection scan, intent check, scope policy, taint tracking, leak protection), and a human approves anything disruptive from their phone.",
@@ -304,6 +314,13 @@ export const athletics = {
 };
 
 export const leadership = [
+  {
+    role: "Secretary",
+    org: "Claude Builder Club · NC A&T",
+    dates: "Nov 2026 – Present",
+    detail:
+      "Build AI literacy hands-on with Claude and other AI tools, support members' programming projects, and manage scheduling and meeting notes for the club.",
+  },
   {
     role: "Cyber Development SIG Lead",
     org: "ACM · NC A&T",
