@@ -40,7 +40,7 @@ export const hero = {
 };
 
 export const stats = [
-  { value: "3.75", label: "GPA, CS @ NC A&T" },
+  { value: "3.68", label: "GPA, CS @ NC A&T" },
   { value: "1st", label: "Lenovo Hackathon" },
   { value: "30+", label: "security alerts triaged weekly" },
   { value: "2x", label: "USA Taekwondo National Team" },
